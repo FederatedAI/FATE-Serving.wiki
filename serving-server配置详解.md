@@ -1,9 +1,7 @@
-
-
 ## serving-server的配置详解
-serving-server的配置包括两个部分 
+serving-server的配置文件
  - serving-server.properties
- - log4j.xml
+
 
 ### serving-server.properties
 
@@ -38,6 +36,11 @@ serving-server的配置包括两个部分
 | external.processCacheDBIndex | securityBoot 使用的redis数据库 |  0 |
 | canCacheRetcode | 可以缓存结果的 returncode，当returnCode为配置中的选项时，认为该次请求可以缓存  |  0,102 |
 | acl.enable |  是否使用zookeeper acl | false|
-| acl.username | acl 用户名 | |
-| acl.password | acl 密码 |  |
+| acl.username | acl 用户名 | 默认空|
+| acl.password | acl 密码 | 默认空 |
+
+
+
+
+
 
