@@ -41,3 +41,6 @@ serving-proxy的配置包括三个部分
 
 ### auth_config.json
 请参考[鉴权配置](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy%E9%89%B4%E6%9D%83%E9%85%8D%E7%BD%AE)
+
+### log4j.xml
+请参考[日志配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%97%A5%E5%BF%97%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
