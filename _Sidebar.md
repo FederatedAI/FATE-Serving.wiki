@@ -5,5 +5,6 @@
     * [serving-server配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/serving-server%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
     * [serving-proxy配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
     * [serving-proxy鉴权配置](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy%E9%89%B4%E6%9D%83%E9%85%8D%E7%BD%AE)
+    * [在线预测接口说明](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%9C%A8%E7%BA%BF%E9%A2%84%E6%B5%8B%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
     * [日志配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%97%A5%E5%BF%97%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
     * [FAQ](https://github.com/FederatedAI/FATE-Serving/wiki/FAQ)
