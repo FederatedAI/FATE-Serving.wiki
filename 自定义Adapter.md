@@ -13,5 +13,6 @@ public interface FeatureData {
 OnlineDataAccessAdapter=NewAdapter
 ```
 用户可以自由实现Adapter中的逻辑，只需要实现FeatureData接口，并修改`serving-server.properties`中`OnlineDataAccessAdapter`配置项为新增Adapter的类名即可。
+> 注意：新增的Adapter需要与FeatureData在同个目录下才可生效
 
 详情可参考：[DTest](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/serving-server/src/main/java/com/webank/ai/fate/serving/adapter/dataaccess/DTest.java)
