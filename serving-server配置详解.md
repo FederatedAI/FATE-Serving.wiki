@@ -1,6 +1,12 @@
 ## serving-server的配置详解
 serving-server的配置文件
  - serving-server.properties
+    
+
+        源码中的配置文件没有罗列出所有配置，只保留了必需的配置，其他配置都采用了默认值。如果需要可以根据以下表格来在配置文件中新增条目。
+
+
+ 
 
 
 ### serving-server.properties
@@ -9,7 +15,7 @@ serving-server的配置文件
 | - | - | - |
 | ip | 监听ip |  0.0.0.0 |
 | port | 服务监听端口 |  8000 |
-| inferenceWorkerThreadNum | 用于预测的线程池大小 |  10 |
+| inferenceWorkerThreadNum | 用于预测的线程池大小 |  机器核心数 |
 | remoteModelInferenceResultCacheSwitch | 预测结果的缓存开关 |  true |
 | OnlineDataAccessAdapter | host端使用，一般用于获取特征，需要自定义开发 | MockAdapter |
 | InferencePostProcessingAdapter| guest端使用，用于在预测结束后的后处理，默认类不做任何处理 |  PassPostProcessing |
