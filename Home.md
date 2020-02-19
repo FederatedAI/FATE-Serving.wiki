@@ -1,4 +1,4 @@
- ## 简介
+## 简介
 fate-serving是FATE的在线部分，在使用FATE进行联邦建模完成之后，可以使用fate-serving进行在线联合预测。
 _**目前的文档只适用于1.2以上版本 **_
 
@@ -19,6 +19,10 @@ fate-serving 的部署架构图如下
    接下来将逐一介绍各个组件的作用
    
 ##### serving-server
+
+serving-server的架构图如下：
+  ![serving-server.jpg](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/serving-server.jpg)
+
 serving-server用于处理所有的在线预测请求、以及模型加载请求。serving-server需要从fate-flow加载模型成功之后才能对外提供服务。在FATE中建好模型之后，通过fate-flow的推送模型脚本可以将模型推送至serving-server。 
 
 推送成功之后，serving-server会将该模型相关的预测接口注册进zookeeper ，外部系统可以通过服务发现获取接口地址并调用。同时本地文件持久化该模型,以便在serving-server实例在集群中某些组件不可用的情况下，仍然能够从本地文件中恢复模型。 
@@ -47,13 +51,13 @@ fate-serving 使用mvn作为jar包管理以及打包的工具，在打包前必�
  具体可以参考[打包部署](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%BA%90%E7%A0%81%E6%89%93%E5%8C%85%E9%83%A8%E7%BD%B2)
 
 
-###  FATE 与fate-serving的交互过程：
+###  fate 与fate-serving的工作流程：
 
 ![image](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/fate-serving-step.jpg)
 
 - 第一步FATE离线建模，具体可参见[FATE](https://github.com/FederatedAI/FATE)
-- 第二步有FATE_FLOW推送加载模型的命令至FATE-SERVING,具体可参见[推送模型](https://github.com/FederatedAI/FATE/tree/master/fate_flow)
-- 第三步是FATE-SERVING收到加载模型命令后，加载模型并持久化,具体可参见[模型相关接口详解](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%A8%A1%E5%9E%8B%E7%9B%B8%E5%85%B3%E6%8E%A5%E5%8F%A3%E8%AF%A6%E8%A7%A3)
+- 第二步有FATE_FLOW推送加载模型的命令至FATE-SERVING,具体可参见[推送模型]()
+- 第三步是FATE-SERVING收到加载模型命令后，加载模型并持久化
 - 第四步FATE-SERVING 注册预测接口至zookeeper，正式对外提供预测接口。预测接口例子可参见[在线预测接口](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%9C%A8%E7%BA%BF%E9%A2%84%E6%B5%8B%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
 
 
