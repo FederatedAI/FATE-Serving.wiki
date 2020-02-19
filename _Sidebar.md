@@ -2,7 +2,7 @@
 * [新手指南](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%96%B0%E6%89%8B%E6%8C%87%E5%8D%97)
     * [源码打包部署](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%BA%90%E7%A0%81%E6%89%93%E5%8C%85%E9%83%A8%E7%BD%B2)
     * serving-server
-        * [serving-server配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/serving-server%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
+        * [配置说明](https://github.com/FederatedAI/FATE-Serving/wiki/serving-server%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
         * [自定义Adapter](https://github.com/FederatedAI/FATE-Serving/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89Adapter)
     * [serving-proxy](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy-%E4%BB%8B%E7%BB%8D)
         * [服务配置](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
