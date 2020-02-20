@@ -10,6 +10,10 @@
         * [鉴权配置](https://github.com/FederatedAI/FATE-Serving/wiki/serving-proxy%E9%89%B4%E6%9D%83%E9%85%8D%E7%BD%AE)
         * [在线预测接口说明](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%9C%A8%E7%BA%BF%E9%A2%84%E6%B5%8B%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
     * [模型相关接口说明](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%A8%A1%E5%9E%8B%E7%9B%B8%E5%85%B3%E6%8E%A5%E5%8F%A3%E8%AF%A6%E8%A7%A3)
+    * 算法模块
+        *[dslparser介绍](https://github.com/FederatedAI/FATE-Serving/wiki/DSLParser%E4%BB%8B%E7%BB%8D)  
     * [服务治理](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86)
     * [日志配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%97%A5%E5%BF%97%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
+    
+
     * [FAQ](https://github.com/FederatedAI/FATE-Serving/wiki/FAQ)
