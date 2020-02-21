@@ -19,7 +19,7 @@ A：在线预测在guest方发起，feature_data的参数会由Guest处理后交
 ***
 Q：请问serving-proxy组件的路由表应该要怎么样配置？
 
-A：请参考https://github.com/FederatedAI/FATE-Serving/wiki/%E8%B7%AF%E7%94%B1%E8%A1%A8
+A：请参考[路由表配置](https://github.com/FederatedAI/FATE-Serving/wiki/%E8%B7%AF%E7%94%B1%E8%A1%A8)
 ***
 Q：请问在生产环境使用，是只需要部署FATE-Serving吗，还是需要和FATE一起部署？
 
@@ -27,7 +27,7 @@ A：离线是FATE，在线：FATE-Serving，需要一起部署，离线训练好
 ***
 Q：请问用fate_flow发布了publish_load_model.json和publish_online_model.json之后，怎么向fate-serving发在线推理请求？
 
-A：目前fate-serving 提供grpc/http接口对外，接口协议在fate-serving源码中inference_service.proto有提供，http接口仅1.2.0以上版本支持，具体可查看[ProxyController.java](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/serving-proxy/src/main/java/com/webank/ai/fate/serving/proxy/controller/ProxyController.java)源码
+A：目前fate-serving 提供grpc/http接口对外，接口协议在fate-serving源码中inference_service.proto有提供，http接口仅1.2.0以上版本支持，具体可查看[ProxyController.java](https://github.com/FederatedAI/FATE-Serving/blob/master/serving-proxy/src/main/java/com/webank/ai/fate/serving/proxy/controller/ProxyController.java)源码
 ***
 Q：请问我在在线推理过程中出现110问题，在FATE—Serving-server下的配置文件serving-server.properties中roll应配置谁的ip地址呢？
 
