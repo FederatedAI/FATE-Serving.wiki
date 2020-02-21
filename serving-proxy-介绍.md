@@ -1,5 +1,5 @@
 ## 位置
-![serving-proxy-arch](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/serving-proxy.png)
+![serving-proxy-arch](https://github.com/FederatedAI/FATE-Serving/tree/master/images/serving-proxy.png)
 从架构上看，serving-proxy 处于整个在线serving架构接入层，是每个联邦方跟外部通信的唯一出入口。同时也是核心模块serving-server的前置层，无论是本方的业务系统，还是其他联邦方，都必须通过serving-proxy才能与serving-server交互。
 ## 功能
 * 作为业务系统调用入口，提供**在线预测接口**，同时支持http和grpc。guest方的业务系统参考[在线预测接口](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%9C%A8%E7%BA%BF%E9%A2%84%E6%B5%8B%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)开发接口，就可以实现在线预测调用。
