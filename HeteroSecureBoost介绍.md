@@ -37,6 +37,6 @@ HeteroSecureBoostingTreeGuest 和 HeteroSecureBoostingTreeHost是 party guest �
 
 当前的HeteroSecureBoost交互次数最坏可能达到树的深度，未来我们会进一步对此优化。  
 相关的推理流程图参考如下：  
-[HeteroSecureBoost在线推理流程图](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/hetero_secureboost_process.png)
+[HeteroSecureBoost在线推理流程图](https://github.com/FederatedAI/FATE-Serving/blob/master/images/hetero_secureboost_process.png)
    
    
