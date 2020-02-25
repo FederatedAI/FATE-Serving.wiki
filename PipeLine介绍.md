@@ -9,7 +9,7 @@ modelProtoMap存储的是离线模型，包含两个部分：
 1. DSL对应的json文件序列化的结果:  
 Key是："pipeline.pipeline:Pipeline"，DSL是FATE离线和在线建模过程描述语言，用户可通过DSL来描述建模过程。
 DSL通过有向无环图来描述建模过程，图上的每个节点都是一个模型组件，每条表代表一个依赖。  
-通过modelProtoMap索引出DSL文件后，调用DSLParser模块来解析即可得到线上推理的流程图，具体可参考 [DSLParser说明文档](./DSLParser介绍.md)  
+通过modelProtoMap索引出DSL文件后，调用DSLParser模块来解析即可得到线上推理的流程图，具体可参考 [DSLParser说明文档](https://github.com/FederatedAI/FATE-Serving/wiki/DSLParser%E4%BB%8B%E7%BB%8D)  
 需要注意的是在线推理使用的DSL是离线建模自动生成的，包含了一些关键信息，用户无法自己配置，必须通过离线训练。 同时，用户请确保在线使用的DSL描述的图中，出度为0的组件只有一个，即最终推理的结果输出只能由唯一组件产生，其他组件为中间处理过程。可通过配置离线训练的DSL里面将多余的组件增加"need_deploy": false 字段来去掉在线推理不使用的组件
 
 2. 各个模型组件
