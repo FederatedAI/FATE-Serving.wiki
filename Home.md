@@ -56,7 +56,7 @@ fate-serving 使用mvn作为jar包管理以及打包的工具，在打包前必�
 ![image](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/fate-serving-step.jpg)
 
 - 第一步FATE离线建模，具体可参见[FATE](https://github.com/FederatedAI/FATE)
-- 第二步有FATE_FLOW推送加载模型的命令至FATE-SERVING,具体可参见[推送模型]()
+- 第二步有FATE_FLOW推送加载模型的命令至FATE-SERVING,具体可参见[推送模型](https://github.com/FederatedAI/FATE/blob/master/fate_flow/README.md#online-inference)
 - 第三步是FATE-SERVING收到加载模型命令后，加载模型并持久化
 - 第四步FATE-SERVING 注册预测接口至zookeeper，正式对外提供预测接口。预测接口例子可参见[在线预测接口](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%9C%A8%E7%BA%BF%E9%A2%84%E6%B5%8B%E6%8E%A5%E5%8F%A3%E8%AF%B4%E6%98%8E)
 
