@@ -44,6 +44,7 @@ serving-server的配置文件
 | acl.enable |  是否使用zookeeper acl | false|
 | acl.username | acl 用户名 | 默认空|
 | acl.password | acl 密码 | 默认空 |
+| proxy | 己方serving-proxy的内部grpc地址，比如 127.0.0.1:8879，只有在不使用zk时才需要配置 | 默认空 |
 
 
 
