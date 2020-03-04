@@ -16,7 +16,7 @@
         * [HeteroSecureBoost介绍](https://github.com/FederatedAI/FATE-Serving/wiki/HeteroSecureBoost%E4%BB%8B%E7%BB%8D)
         * [PipeLine介绍](https://github.com/FederatedAI/FATE-Serving/wiki/PipeLine%E4%BB%8B%E7%BB%8D)
         * [dslparser介绍](https://github.com/FederatedAI/FATE-Serving/wiki/DSLParser%E4%BB%8B%E7%BB%8D) 
-        * [模型生产发布流程使用指南](https://github.com/FederatedAI/FATE-Serving/wiki/%E5%BB%BA%E6%A8%A1%E6%B5%81%E7%A8%8B%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)         
+        * [模型生产发布流程使用指南](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%A8%A1%E5%9E%8B%E7%94%9F%E4%BA%A7%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)         
     * [服务治理](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%9C%8D%E5%8A%A1%E6%B2%BB%E7%90%86)
     * [日志配置详解](https://github.com/FederatedAI/FATE-Serving/wiki/%E6%97%A5%E5%BF%97%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
     
