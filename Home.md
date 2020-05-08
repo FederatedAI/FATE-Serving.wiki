@@ -6,7 +6,7 @@ _**目前的文档只适用于1.2以上版本 **_
 
 ### 部署架构 
 fate-serving 的部署架构图如下
-       ![fate-serving-infrastructure.jpg](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/fate-serving-infrastructure.jpg)
+       ![fate-serving-infrastructure.jpg](https://github.com/FederatedAI/FATE-Serving/blob/master/images/fate-serving-infrastructure.jpg)
 
 
 如上图所示，整个集群需要有几个组件
