@@ -21,7 +21,7 @@ fate-serving 的部署架构图如下
 ##### serving-server
 
 serving-server的架构图如下：
-  ![serving-server.jpg](https://github.com/FederatedAI/FATE-Serving/blob/develop-1.2/images/serving-server.jpg)
+  ![serving-server.jpg](https://github.com/FederatedAI/FATE-Serving/blob/master/images/serving-server.jpg)
 
 serving-server用于处理所有的在线预测请求、以及模型加载请求。serving-server需要从fate-flow加载模型成功之后才能对外提供服务。在FATE中建好模型之后，通过fate-flow的推送模型脚本可以将模型推送至serving-server。 
 
