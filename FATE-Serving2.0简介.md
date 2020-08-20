@@ -14,12 +14,12 @@ FATE-SERVING 2.0 支持的特性：
 
 
 ## 架构图
-![image-20200812100310796](https://github.com/FederatedAI/FATE-Serving/blob/feature-2.0-self/images/image-20200812100310796.png)
+![image-20200812100310796](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812100310796.png)
 
 ## 部署架构 
 
 fate-serving 的部署架构图如下
-![image-20200812102459733](https://github.com/FederatedAI/FATE-Serving/blob/feature-2.0-self/images/image-20200812102459733.png)
+![image-20200812102459733](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812102459733.png)
 
 如上图所示，整个集群需要有几个组件
 
@@ -41,4 +41,4 @@ fate-serving 的部署架构图如下
 
 ## 工作时序图
 
-![image-20200812100121588](https://github.com/FederatedAI/FATE-Serving/blob/feature-2.0-self/images/image-20200812100121588.png)
+![image-20200812100121588](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812100121588.png)
