@@ -25,5 +25,3 @@
 * [新手指南2.0](https://github.com/FederatedAI/FATE-Serving/wiki/FATE-serving2.0%E7%AE%80%E4%BB%8B)
     * [源码打包部署2.0](https://github.com/FederatedAI/FATE-Serving/wiki/FATE-serving2.0%E6%89%93%E5%8C%85%E4%BB%A5%E5%8F%8A%E9%83%A8%E7%BD%B2)
     * [部署案例2.0](https://github.com/FederatedAI/FATE-Serving/wiki/FATE-serving2.0%E9%83%A8%E7%BD%B2%E6%A1%88%E4%BE%8B)
-
-https://github.com/FederatedAI/FATE-Serving/wiki/FATE-serving2.0%E9%83%A8%E7%BD%B2%E6%A1%88%E4%BE%8B
