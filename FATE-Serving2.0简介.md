@@ -40,5 +40,4 @@ fate-serving 的部署架构图如下
      zookeeper 用户各组件的信息同步协调以及服务注册于发现
 
 ## 工作时序图
-![](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812102459733.png)
 ![image-20200812100121588](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812100121588.png)
