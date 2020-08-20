@@ -23,4 +23,4 @@
 
     * [FAQ](https://github.com/FederatedAI/FATE-Serving/wiki/FAQ)
 * [新手指南2.0](https://github.com/FederatedAI/FATE-Serving/wiki/FATE-serving2.0%E7%AE%80%E4%BB%8B)
-      [源码打包部署]
+    * [源码打包部署]
