@@ -19,7 +19,7 @@ FATE-SERVING 2.0 支持的特性：
 ## 部署架构 
 
 fate-serving 的部署架构图如下
-![image-20200812102459733](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812102459733.png)
+![image-20200812102459733](![](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/image-20200812102459733.png))
 
 如上图所示，整个集群需要有几个组件
 
