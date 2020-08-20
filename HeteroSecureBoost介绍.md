@@ -23,19 +23,18 @@ HeteroSecureBoost是HeteroSecureBoostingTreeGuest和HeteroSecureBoostingTreeHost
    
 ## HeteroSecureBoostingTreeGuest and HeteroSecureBoostingTreeHost
 
-HeteroSecureBoostingTreeGuest 和 HeteroSecureBoostingTreeHost是 party guest 和host对应的实现代码，其中party guest收到请求后，会执行推理过程，与此同时，需要与host一起决策每个树的预测流程，下面给出具体说明。
+HeteroSecureBoostingTreeGuest 和 HeteroSecureBoostingTreeHost是 party guest 和host对应的实现代码，其中party guest收到请求后，会执行推理过程，与此同时，需要与host一起决策每个树的预测流程，在新版本中，serving对预测流程做了专门优化，现预测流程如下:
 
-1. HeteroSecureBoostingTreeGuest 发起推理指令给host
-2. Host 接收到推理指令后，执行完整的推理调用逻辑（数据预处理->特征工程->HeteroSecureBoost)，当首次调用HeteroSecureBoostingTreeHost的predict函数时，host方直接将上游组件的特征数据保存到数据库中。
-3. HeteroSecureBoostingTreeGuest继续推理逻辑，首先对每个树进行遍历，等每个树遍历完成之后，如果treeLocation为空，进入5，否则进入4。
-   遍历规则是：  
-   a. 如果到达了叶子节点，则记录下节点编号，停止遍历。  
-   b. 否则如果该点属于guest方，则使用自身特征数据判断下一层节点的走向，重复该过程直到碰到节点为host方或者走到了叶子节点。
-   c. 如果该点属于host方，则将(treeId, treeNodeId)保存至treeLocation  
-4. Guest给Host发送treeLocation，host接收到后，从数据库中取出特征数据，然后遍历树集合，将结果反馈给guest，guest得到结果后，返回3
+1. HeteroSecureBoostingTreeGuest 首先执行本地推导，对于所有的树进行遍历，如果某棵树遇到host节点，则将host节点记录；如果所有树都没遇到host节点，则得到叶子节点权重，跳至5。
+2. HeteroSecureBoostingTreeGuest 遇到的host节点，通过通信通知Host。
+3. Host 接收到推理指令后，执行完整的推理调用逻辑（数据预处理->特征工程->HeteroSecureBoost)，完成数据处理后，Host本地提取节点路由：对于该预测的样本，对于所有自身拥有的Host节点，判断该样本的遍历方向（向左还是向右），并把所有的路由方向记录下来。
+4. Host将提取出的路由方向整理发送至Guest
+3. HeteroSecureBoostingTreeGuest继续推理逻辑，由于已经获得Host方发送的路由表，则在后续的推理过程中，遇到任何的Host的节点，都可以知道遍历方向。 Guest从记录的host节点继续往下推导，直至到达叶子节点。
 5. Guest得到每个树的节点编号，利用节点编号索引出叶子权重，经过处理后得到预测结果，并将结果输出，推理流程完成。  
 
-当前的HeteroSecureBoost交互次数最坏可能达到树的深度，未来我们会进一步对此优化。  
+当前的HeteroSecureBoost交互次数最坏情况下也仅需要1次数据交换。
+另外，HeteroSecureBoost在最新版本中支持批量预测。
+  
 HeteroSecureBoost在线推理流程图如下： 
 ![image](https://github.com/FederatedAI/FATE-Serving/blob/master/images/hetero_secureboost_process.png)
    
