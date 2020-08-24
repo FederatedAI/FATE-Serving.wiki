@@ -1,6 +1,9 @@
 ## 简介
 fate-serving是FATE的在线部分，在使用FATE进行联邦建模完成之后，可以使用fate-serving进行在线联合预测。
-_**目前的文档只适用于1.2以上版本 **_
+_**目前的文档只适用于1.X版本 **_
+2.0版本文档请点击[2.0](https://webank-ai-1251170195.cos.ap-guangzhou.myqcloud.com/FATE-SERVING-2.0.html    ) 
+
+
 
 
 
